@@ -1,0 +1,13 @@
+node_modules/
+dist/
+dist-server/
+coverage/
+backups/
+.git/
+.env
+.env.*
+!.env.example
+.npmrc
+*.db*
+*.sqlite*
+
